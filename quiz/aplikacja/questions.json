@@ -1,0 +1,28 @@
+[
+  {
+    "q": "Ile jest 2+2?",
+    "choices": [
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4"
+  },
+  {
+    "q": "Stolica Polski to?",
+    "choices": [
+      "Kraków",
+      "Warszawa",
+      "Gdańsk"
+    ],
+    "answer": "Warszawa"
+  },
+  {
+    "q": "speed w or l",
+    "choices": [
+      "w",
+      "l"
+    ],
+    "answer": "w"
+  }
+]
